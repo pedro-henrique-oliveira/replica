@@ -17,13 +17,10 @@ function App() {
     <main>
     <section className={s.s1}>
       <div>  
-      <h1 className={s.title}>Credibilidade, segurança e resultado</h1>
-      <p>Trabalhamos ao lado dos nossos clientes na busca por conformidade e</p>
-      <p>resultados no ambiente tributário. Somos propositivos em temas de economia</p>
-      <p>e recuperação tributária. Quando somos procurados, nossa orientação é</p>
-      <p>reduzir o risco da operação ao aplicar décadas de experiência combinado com</p>
-      <p>elevado rigor. Assim, melhoramos a nossa performance e os processos de</p>
-      <p>tomada de decisão dos nossos clientes.</p>
+      <h1  className={s.title}>Credibilidade, segurança e resultado</h1>
+      <p>
+      Trabalhamos ao lado dos nossos clientes na busca por conformidade e resultados no ambiente tributário. Somos propositivos em temas de economia e recuperação tributária. Quando somos procurados, nossa orientação é reduzir o risco da operação ao aplicar décadas de experiência combinado com elevado rigor. Assim, melhoramos a nossa performance e os processos de tomada de decisão dos nossos clientes.
+      </p>
       </div>
     </section>
     
