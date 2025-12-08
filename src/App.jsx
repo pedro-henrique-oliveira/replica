@@ -1,5 +1,5 @@
 import s from './App.module.css'
-import logo from '/logo.jpeg'
+
 
 function App() {
 
@@ -11,7 +11,7 @@ function App() {
       <a href="#h3">atuação</a>
       <a href="#h4">proficionas</a>
       <a href="#h5">contéudo</a>
-      <h1><img src={logo} alt={logo} width={200} /></h1>
+ 
     </nav>
 
     <main>
@@ -23,10 +23,21 @@ function App() {
       </p>
       </div>
     </section>
-    
-    <section className={s.s2}>
-    <p><strong>QUEM SOMOS</strong></p>
+
+    <section className={s.video}>
+      <h2>
+        <iframe width="800px" height="355" src="https://open.spotify.com/embed/show/3z2k67lnJWq5TbKpMbz2Dg?utm_source=generator" frameborder="0" left={50} right={50}></iframe>
+      </h2>
     </section>
+
+    <section className={s.s2}>
+      <div>
+        <h1>Quem Somos</h1>
+        <li>Especializado em oportunidades tributárias</li>
+        <p>Equipe multidisciplinar especializada em atuação estratégica em economia tributária. Entendemos cada setor e apresentamos os temas com maior impacto potencial.</p>
+      </div>
+    </section>
+    
     </main>
     </>
 
