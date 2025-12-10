@@ -11,8 +11,13 @@ function App() {
       <a href="#h3">atuação</a>
       <a href="#h4">proficionas</a>
       <a href="#h5">contéudo</a>
- 
+      <img width={20} src="link2.png" alt="link" />
+      <img width={20} src="instagram.png" alt="instagram" />
+      <img width={20} src="yt.png" alt="yt" />
+      <img width={20} src="sp1.png" alt="sp" />
+      <button>contato</button>
     </nav>
+
 
     <main>
     <section className={s.s1}>
@@ -26,15 +31,20 @@ function App() {
 
     <section className={s.video}>
       <h2>
-        <iframe width="800px" height="355" src="https://open.spotify.com/embed/show/3z2k67lnJWq5TbKpMbz2Dg?utm_source=generator" frameborder="0" left={50} right={50}></iframe>
+       <h1>Quem Somos</h1>
+        <li><strong>Especializado em oportunidades tributárias</strong></li>
+        <p>Equipe multidisciplinar especializada em atuação estratégica em economia tributária. Entendemos cada setor e apresentamos os temas com maior impacto potencial.</p>  <iframe width="800px" height="355" src="https://open.spotify.com/embed/show/3z2k67lnJWq5TbKpMbz2Dg?utm_source=generator" frameborder="0" left={50} right={50} left= "100px" right= "350px" margin-top= "550px" ></iframe>
+      </h2>
+    </section>
+
+    <section className={s.video1}>
+      <h2>
+        <iframe width="1500px" height="355" src="https://open.spotify.com/embed/playlist/3ehvsBaefa3cbhWAE2N6GG?utm_source=generator&theme=0" frameborder="0" left={50} right={50}></iframe>
       </h2>
     </section>
 
     <section className={s.s2}>
       <div>
-        <h1>Quem Somos</h1>
-        <li>Especializado em oportunidades tributárias</li>
-        <p>Equipe multidisciplinar especializada em atuação estratégica em economia tributária. Entendemos cada setor e apresentamos os temas com maior impacto potencial.</p>
       </div>
     </section>
     
